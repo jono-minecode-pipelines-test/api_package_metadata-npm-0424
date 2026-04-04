@@ -1,0 +1,48 @@
+{
+    "name": "03-customz",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-customz@1.0.0",
+    "_nodeVersion": "14.17.0",
+    "_npmVersion": "6.14.13",
+    "dist": {
+        "integrity": "sha512-dlOfkV4inzuNmsAQw2RKHWjKoPsdAYWyONJbb9jXXbZk6vvj8AI6Al2nruV0LFXB6+xgFu0TfTf9+4tGoektwQ==",
+        "shasum": "6ac8f4fab34a8804a9eae5c893da2b9a832c1265",
+        "tarball": "https://registry.npmjs.org/03-customz/-/03-customz-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 517,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJh3q3KCRA9TVsSAnZWagAArHwP/i4G7ffwUDrDzGEdaRMw\nrE6HtZL6xxYtDOUZaQrjIbpf0DAGauDtzKXCf00lZkLbS5iRqpeHS5oXt4bP\nBLtMTRv9VUBCYTPaEVOUn//g3UgF9OtoAbdeS4xSzlpAu1zrOKP0PaRo4FFs\n9wgN7qlr1tqS3bxg2gTg2PW/cmHegdo9kGbrt1AGBaTEU0OAA0FiccJTzgEr\ntMSnugP01Edj/sAX68D85+ItUrlzmdkinVOG7Luqr6l6Zj8KL7GCOGjKYFDm\n76yq2IxiJEeK/iWXk7NgGVsnckcuHMblM+UiawIjpklkDHGzgz+6RkaK008X\nqtzbJXXZgVw8ViB49PVT776r6wLlOmX59CD2i02tn0pDeJ6oeJ+56tSP2CSo\nreevaLZep7F8ew4r7UKc6aPtrukEj+8jRHZrfTq2FnzWGYSQ1uYXo2meuFTw\nz+nUvhsDhettkxb+nyMbM2m0ZAICUqbtQozX9yIiDiYJCM6gHgLKUBhwTmW8\nUUWxzEmAO84byPRuuKZEFwfMWE1vV+6+MszGjfKNnVWYBzPp8ymzruT2QlBA\ncLIWY7ucsE75S6s0/6F90+B9H8mdcWaJFbfn1k07CcIM5bAweXs95PkJnjwV\nvXws1L6I4B3zpQ9/O/prDv3uxMTtBMz8sdYOl7dROsC1CQMx72brsqNRdOc4\nzwwf\r\n=lcL1\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDI7iPrQ35hyaGOXhQJN9ZY+mVHsLirl7eqiwWu3X4X/AIgHzTNlAgc3Ugk1vy54ZFvQeMVNQbtRXhNbw90UadteXo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "lazy_fun",
+        "email": "zmaoning06@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lazy_fun",
+            "email": "zmaoning06@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-customz_1.0.0_1641983434466_0.39575661737912027"
+    },
+    "_hasShrinkwrap": false
+}

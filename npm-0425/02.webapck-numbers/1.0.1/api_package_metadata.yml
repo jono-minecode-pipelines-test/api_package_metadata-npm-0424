@@ -1,0 +1,44 @@
+{
+    "name": "02.webapck-numbers",
+    "version": "1.0.1",
+    "description": "",
+    "main": "dist/webpack-numbers.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "lodash": "^4.17.21",
+        "webpack": "^5.92.0",
+        "webpack-cli": "^5.1.4"
+    },
+    "gitHead": "71fcfb45853fdd204c635f594a140a7d0537ff6b",
+    "_id": "02.webapck-numbers@1.0.1",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "8.1.2",
+    "dist": {
+        "integrity": "sha512-fr4v3KwhPWK4jFZDZsUh6WPgMbXPcop4QoMpjI+DB9YDNkThh95HvXTfnvr1NUDxBnhjiIqjItH7viKRTsJghw==",
+        "shasum": "5407f1e6a659bfb56681a2b4386590c4be5ed347",
+        "tarball": "https://registry.npmjs.org/02.webapck-numbers/-/02.webapck-numbers-1.0.1.tgz",
+        "fileCount": 7,
+        "unpackedSize": 2972,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAi68DFSn6gTDadf3/yoa4YiCK7v6/tBYZ0z8VHTlqQJAiAgrQ5M7VEMegH+MnwOpfNdnTunRpDmD5WUJOjdjh/3Mg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jiangguoshuai",
+        "email": "1833307112@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02.webapck-numbers_1.0.1_1718938656753_0.9091623701180298"
+    },
+    "_hasShrinkwrap": false
+}

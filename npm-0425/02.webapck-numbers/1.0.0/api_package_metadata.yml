@@ -1,0 +1,44 @@
+{
+    "name": "02.webapck-numbers",
+    "version": "1.0.0",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "02.webapck-numbers@1.0.0",
+    "dist": {
+        "shasum": "d7fb8463e0dc814d9e738dc895824b8dcf5c950d",
+        "tarball": "https://registry.npmjs.org/02.webapck-numbers/-/02.webapck-numbers-1.0.0.tgz",
+        "fileCount": 7,
+        "integrity": "sha512-ENvcl4DEW9W2fkuPbLvR5sGBhbOCCBLHFBd8y7WHqEj0JN+MhzxKAPXa5ZAnQ1k+VB5n2L9Vjujl9Yg56roViw==",
+        "signatures": [
+            {
+                "sig": "MEUCIQCjHGiGRPS2jkgx2d0GMOG1e/MD11nF7cxs5tUyZx045QIgIrCt/YuqJuVdAzW3VkAs6fW34B2ez7PLDQUwq2M6Dg8=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 2955
+    },
+    "main": "index.js",
+    "gitHead": "71fcfb45853fdd204c635f594a140a7d0537ff6b",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "jiangguoshuai",
+        "email": "1833307112@qq.com"
+    },
+    "_npmVersion": "8.1.2",
+    "description": "",
+    "directories": {},
+    "_nodeVersion": "16.13.1",
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "lodash": "^4.17.21",
+        "webpack": "^5.92.0",
+        "webpack-cli": "^5.1.4"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/02.webapck-numbers_1.0.0_1718938401167_0.36293733920527815",
+        "host": "s3://npm-registry-packages"
+    }
+}

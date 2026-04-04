@@ -1,0 +1,48 @@
+{
+    "name": "03-custom34fd",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom34fd@1.0.1",
+    "_nodeVersion": "14.16.1",
+    "_npmVersion": "6.14.12",
+    "dist": {
+        "integrity": "sha512-brTh0gcZU+0n6YcTWch3cUGxnMHSCiY8H3l0DdRuxDrfn/r3xWEoitq8pWRZmKrYNcZ/zq7aRVXL2cjxgGOqlw==",
+        "shasum": "e64f781181f9407342ae672c7b2a3f80d99d59da",
+        "tarball": "https://registry.npmjs.org/03-custom34fd/-/03-custom34fd-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 494,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJggpNICRA9TVsSAnZWagAA74AQAIlhpd+oV6//MenZW6St\n5WA6COv9Okms4/ZgImwKJk9PKrMaWwVBheaVLITxYivkOvtVFwq1B3danP9x\nn372Q3V9r0xqhHOgq9uqcpekU6J9jo83sini35QHQu7qDpqucFEzDqRnNJzG\nv9Q0J9u/juM95lDefWBNr/VYi0QZxnjVjaRdI9XvSapcg1mvVu7IX78nxH/H\nOSUa4F3ZxMZMMu3SmfitfMyrD0bwtzgOKV0mkd4dVnnle3aSEukq5Glx9zgp\nOQVKKN4ay41haRkZmfvRkVO2A31nm5N8bWmId+2bn+a5Wec07TyoaQftuL8C\ncxz89134RCU7Yj13UKhI799OG+rgVDg4HkKxbi5k8Po0syfCFOM4ui7HgPZG\nXj24jyFP6aWHg4fIDEAJsEHzvDf557suM7MJdn2PSYQ+gc0wOo3a5NjPH91H\ni0c+BODgzotHJF628YvngIZ4OAa1LFZWuatSeKHXREM7Ah0lrOLeUcRhG0U5\nJvinTtH1nEFJeW34KzpbnsYO+UIl7/jYKRk4bF7+D0tjr+4h6REIoi75ekCs\nFf3FciHkHYI2eAy8pf8CF+t09bwi4H29DURcBYZ15Bq3zSovi9mjbj2JNTTM\nuc1//1OlF2BaPa8zzEmqUnwjGJz1CdmWtQJQXKjINs3Jovc2Cd4VGQPF7GL1\nKkNz\r\n=XpIb\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDsBo2JvA6TGmPLonDpEMArAj7kLmz+DgUJZF8kltn/FAiEAhecFOqcCyKaCb05pMnxhAJBBr6WtaqF1WkodHu9S2Nk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "oldcapitalist",
+        "email": "775517776@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "oldcapitalist",
+            "email": "775517776@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom34fd_1.0.1_1619170119527_0.8288047689476847"
+    },
+    "_hasShrinkwrap": false
+}
