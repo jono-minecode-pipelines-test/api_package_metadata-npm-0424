@@ -1,0 +1,51 @@
+{
+    "name": "101-todolist",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.2"
+    },
+    "_id": "101-todolist@1.0.0",
+    "gitHead": "7962d8d241b4bb73f2b3ad1a3b0948a16a2e3331",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-9v/WHMbshR4QntFtyTXcfiERFzEatMoD0qVZ3EAqynlyIQouEuY8/iWHPgxYn4baBxameorS79Qn++UAXUZ2NQ==",
+        "shasum": "27b3d71cac18ae1bbde84b789d3e5fcb70d8651e",
+        "tarball": "https://registry.npmjs.org/101-todolist/-/101-todolist-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16331,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAD7G7zpYyvNkmNixVatRlToO/YI1fNk9tZV4Uizfdy+AiEA8N/zyWvO9gLawcubqqgLrrCX42yQhkCl18jB0IFCclY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aimankhan",
+        "email": "aimhanif321@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aimankhan",
+            "email": "aimhanif321@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/101-todolist_1.0.0_1713899294431_0.48977900227813276"
+    },
+    "_hasShrinkwrap": false
+}

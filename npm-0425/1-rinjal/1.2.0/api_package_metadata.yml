@@ -1,0 +1,57 @@
+{
+    "dependencies": {
+        "hardhat-scroll": "^2.2.2",
+        "ruddyzk": "^0.3.0",
+        "akmaloktav": "^1.1.5",
+        "alvinlm": "^1.1.6",
+        "punjara": "^1.1.5"
+    },
+    "name": "1-rinjal",
+    "version": "1.2.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/lava-ncsss"
+    },
+    "keywords": [
+        "f"
+    ],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "1-rinjal@1.2.0",
+    "_nodeVersion": "18.15.0",
+    "_npmVersion": "9.5.0",
+    "dist": {
+        "integrity": "sha512-H+arR2INAGEbBImlWUzw0gGbiKRs6CFwAclz3kaVWIBKH9X1PBSuBATjgq2FkR98f8A3LQX9Jki03XL/PZ6gWw==",
+        "shasum": "9be25f2a335b20b4403e573e48d58c2c27a4114e",
+        "tarball": "https://registry.npmjs.org/1-rinjal/-/1-rinjal-1.2.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 465,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBsLRhcVkKjKKE3OjNEGmE/swZ71oS1oKFtFrTb9ag2yAiAnPhTtD3rEbIO8ATva6rIUm/oG3sXbxo2E7q+HtOyD1Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rizkisofyani",
+        "email": "rizkisofyani04@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rizkisofyani",
+            "email": "rizkisofyani04@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-rinjal_1.2.0_1717213283721_0.10164342247465274"
+    },
+    "_hasShrinkwrap": false
+}

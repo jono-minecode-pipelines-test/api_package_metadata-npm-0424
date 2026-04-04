@@ -1,0 +1,45 @@
+{
+    "name": "1.12rk",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1.12rk@1.0.0",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-05DKBEebIasr/W50TCyWOIVuFoViOSO66X+0tJ1sEGBDOAT5kNW9RWHdTqNeBhX9iDjXBe7KEqdEm7PwQzMqeA==",
+        "shasum": "00f0320c2fef4792dbeaf0ee5b5fb2d10e51d44e",
+        "tarball": "https://registry.npmjs.org/1.12rk/-/1.12rk-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 220,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJh3iK8CRA9TVsSAnZWagAAtpoP/2gcik/BrmfoB+5iTLR7\nd462kLogIsJVzyodM8sz+emv2IL2h/u6lXB25LIXPGqxzmgLgzIiMhJ6lRM6\n8kDLqdohKuHBA2k8eNDvaVOyIk77R0DP4jayDvwdD0SBvGN51gi1d13eacRc\nHhumNW/HzqIDw2AEI+oZ8P3ymT74W1dd4J0XbNyQAyg+VcqdXy4dXH6kKHZu\n2EEbgqVtbufQEpbs3b9FszSY2uExC6mBYWGBt3fYZhWOLGkdaYZVz5HOKxDD\nZCU46bI5GqN419JFuL3E/8hhZ+xBE+xmJMXQzMZUwy2gWVJYNiPPglM50Ty+\n9UnbaATxZrPbgNdPOpx2lyvZqXVQyGPRBrKOv0j5TOmWxowXMWXTG4qXj2QM\nb1Q4MaZFBfBoXpbCQ8w/SVgHIEbfZqrBn1F5xdff7c3D62iXZLjfNIVkhPe7\nEb1SF7Qg68rlw+yEQ5fgeS2p4dPif7ylHPryvlb2XWnrjVoVs0/8JX/+5Y41\nQhC6bK42iR+Lg+YAv8j7ZZXehIAFRIhw51YLxSb+RiXWLK0QBmcjcWztIuK3\nU3yDrXa5k1sTmVH77s+d9to1MuR17I/ifmYQB+TywD17JrLJcF6Z3sQ9IP2A\nyXNM6XKmsaEFd8SZuIh8uXFd5jC2et6/TajH/0FWJUplripFi4qru/i9KHlC\n/dkL\r\n=k0lB\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD9/tRnW4EKewsrPcqgWOC9lqh+FpAc3EXVzYr4mPD1KQIgbmvjrncfEyYwY/8mil5kw1dBdmqILgvRiLsqrYbhIrA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "waoqi",
+        "email": "1357763935@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "waoqi",
+            "email": "1357763935@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1.12rk_1.0.0_1641947836475_0.8949316847019455"
+    },
+    "_hasShrinkwrap": false
+}
