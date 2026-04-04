@@ -1,0 +1,58 @@
+{
+    "name": "110-calculator",
+    "version": "1.0.1",
+    "description": "A simple calsulator with Typescript, Node.js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "110-calculator": "index.js"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Hira Mohammad"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "110-calculator@1.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-5ZPKB6erOai46uIABzsbJ7xR8+yMc1Uuy+DB3RIkXoYB25+SXzBAX1dSYcKGSmAmnRRvVVWp3sRdlNCf5wBL2Q==",
+        "shasum": "4cd858ff960092bfda9aa64c26ed5813b1929b35",
+        "tarball": "https://registry.npmjs.org/110-calculator/-/110-calculator-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14742,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHycWv1sAhp9ObYyV9XLoDeJotCzkbsaCKpb3ojkbuudAiEAz8p0hoksyB7VIxG4Uh6koWgG1P1NfbP3eYXy6eeIlCs="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rizwanashireen110",
+        "email": "arih.hira123@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rizwanashireen110",
+            "email": "arih.hira123@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/110-calculator_1.0.1_1711825542181_0.4569778722312743"
+    },
+    "_hasShrinkwrap": false
+}
