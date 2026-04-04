@@ -1,0 +1,55 @@
+{
+    "name": "0g-agent-kit",
+    "version": "1.0.0",
+    "keywords": [],
+    "author": {
+        "name": "Power House"
+    },
+    "license": "MIT",
+    "_id": "0g-agent-kit@1.0.0",
+    "maintainers": [
+        {
+            "name": "prateush04",
+            "email": "prateushsharma@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/dumprahul/erc4008#readme",
+    "bugs": {
+        "url": "https://github.com/dumprahul/erc4008/issues"
+    },
+    "dist": {
+        "shasum": "66a9cf7731e7f3a0445b19888e6438c09bd08e12",
+        "tarball": "https://registry.npmjs.org/0g-agent-kit/-/0g-agent-kit-1.0.0.tgz",
+        "fileCount": 1,
+        "integrity": "sha512-cXqFQN7nS4RTv5C/acK+bmNx4UMSHZ9OKt0afBkEvMz7XaDDA7fM+Kk1PToM3EvZbz6x7Q4eH5h1J96KByw0eQ==",
+        "signatures": [
+            {
+                "sig": "MEYCIQC52ykULsZeHcXb9XgwPL3F7YiA+icnPy26cSCjSvWaPgIhAPNlJ81bZhDzlSGVDm35xhF5tYEjaH34/XBameoTdDYk",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 504
+    },
+    "main": "index.js",
+    "gitHead": "f54b288976581e37aa46abfbdf5ebbdfa62c85b2",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "prateush04",
+        "email": "prateushsharma@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/dumprahul/erc4008.git",
+        "type": "git"
+    },
+    "_npmVersion": "10.9.3",
+    "description": "0g agent kit powered Power House",
+    "directories": {},
+    "_nodeVersion": "22.18.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0g-agent-kit_1.0.0_1758982067912_0.933005940714903",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

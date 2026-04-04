@@ -1,0 +1,54 @@
+{
+    "name": "07-student-managment-system",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "07-student-managment-system": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "07-student-managment-system@1.0.0",
+    "gitHead": "daf5c43f181c38ec0ecd23e85079a9084ad6895e",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-aDcekKjX5sl39dOObYXh1JxqUdWZojxKKyQ6ekkB5WvXncPTR42E5rVBYrp744LpAO6gp95y3YB/JI1KH2Wa1A==",
+        "shasum": "02ebe4c6c3c3959e513807516d6449b2b86e19df",
+        "tarball": "https://registry.npmjs.org/07-student-managment-system/-/07-student-managment-system-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 23287,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDWgD5zZmNdB5dpddjdnPfiyIMGo5iDHa0yVNlDqjl7ggIhAMCsyyS2KotpCc4bzA1lQIfiMxlDHqr83DntuPv4qq65"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hurmat_ayub",
+        "email": "hurmatayub64@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hurmat_ayub",
+            "email": "hurmatayub64@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07-student-managment-system_1.0.0_1716503568485_0.1107876229088649"
+    },
+    "_hasShrinkwrap": false
+}

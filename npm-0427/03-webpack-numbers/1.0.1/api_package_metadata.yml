@@ -1,0 +1,50 @@
+{
+    "name": "03-webpack-numbers",
+    "version": "1.0.1",
+    "description": "",
+    "main": "dist/webpack-numbers.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "lodash": "^4.17.21",
+        "webpack": "^5.61.0",
+        "webpack-cli": "^4.9.1"
+    },
+    "_id": "03-webpack-numbers@1.0.1",
+    "_nodeVersion": "14.18.1",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-O4x9K0EvPUOMz6gLn0CW8v+i8In87cBULiB/zbWS1RTwuSXv581YK6Ji7TAHncKFfnP6BOZDaFIAF2xdOBd6GA==",
+        "shasum": "222273c4c7829945af5be40251b73a949a90650f",
+        "tarball": "https://registry.npmjs.org/03-webpack-numbers/-/03-webpack-numbers-1.0.1.tgz",
+        "fileCount": 7,
+        "unpackedSize": 3085,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhuduGCRA9TVsSAnZWagAAu9wQAJaC9fucy4kt/qSODeH/\nysMmoxUyz0U8pJjJZLIt1UZ4rsEIcvFgEqIn0G3DqVXLOqKi2qkZK02qdtzp\nR2RSdETiRuqUiwgG7m5PvP2B3bPdngYqp5JsLOqv2QEXk3kI+vkgqDeoxR/Y\nlVu8T+yOzLddBIVEipOlfc1u0TMnuTb/VSpSbHdXxHY1VcfdxZF6zMX9dx4X\nTqy+ZyMdK5R5+duQL2o87xV3nBuf5TX8dhrVX3zaOWaQk0ysviUd9Bh6GvoX\n2dd/0tKe6W1Fw58sCi+QmpepN9oVOhfiWRtEoIjcGY+ysiBnkWcVKBwvzXHW\nVwLLCK4cgaa/wKuVxYnKtOlBIy01F+ah2iM+q8vP5XaJr0Ox1+V4nEaLWleJ\nnhnBpRhMqRQym5bAV/0Gajtah/syioYL00vHt7UrafgDGjerTPcI6LO1CQF4\nTz91oTGFzz9URnmYonW7TgaE2gMe9O3C1XKCEaOrFDcwTQCfUvWukrcSa2bh\nJPoDjqKKWd/7eELHxu/ESLVjQFq8+xU2XtOxW3RaLzWxl76cI0k/9zS+sixZ\nzK/pjZz77gEGeziYVzMxhVwFPnSD6Qi2NHKDKX2saGc5oauHoKTovEK3BUHP\naVjjikXqIoFjCMVEN7oNMTjbXhbsQxhMmhF7d1XIrU04vP8w99x1YeHa3RKR\nH5sD\r\n=IZ61\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGSSvzF7xrjThugYVHcM/ZkKFO7TxQTBW52NTCnp2dUcAiBDdFFh6mVw+omVl1lksF95GGV9AyxgX3xTmtqidMqUxg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "felix_lurt",
+        "email": "2518121701@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "felix_lurt",
+            "email": "2518121701@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-webpack-numbers_1.0.1_1636009102510_0.4986184414395376"
+    },
+    "_hasShrinkwrap": false
+}

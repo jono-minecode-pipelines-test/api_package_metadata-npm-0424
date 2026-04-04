@@ -1,0 +1,64 @@
+{
+    "name": "0g-agent-kit",
+    "version": "2.2.0",
+    "description": "0g agent kit powered by Power House",
+    "main": "src/index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Power House"
+    },
+    "license": "MIT",
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dumprahul/erc4008.git"
+    },
+    "bugs": {
+        "url": "https://github.com/dumprahul/erc4008/issues"
+    },
+    "homepage": "https://github.com/dumprahul/erc4008#readme",
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.2",
+        "ethers": "^6.15.0",
+        "express": "^5.1.0",
+        "groq-sdk": "^0.32.0"
+    },
+    "devDependencies": {},
+    "_id": "0g-agent-kit@2.2.0",
+    "gitHead": "f9f180e33718c4759abdf201326401263b42c422",
+    "_nodeVersion": "22.18.0",
+    "_npmVersion": "10.9.3",
+    "dist": {
+        "integrity": "sha512-ZQ4byDMa0hfSZx2V2NiFrE+Ajr7PxY6RkkEIxN9F4mdKWqS/9zAAQPrkqTmFDGZ1txDsLnK7KucEAPFVAho/vw==",
+        "shasum": "3300f8c64f5fcd52c2f896e77cc62e48fdb8cafd",
+        "tarball": "https://registry.npmjs.org/0g-agent-kit/-/0g-agent-kit-2.2.0.tgz",
+        "fileCount": 34,
+        "unpackedSize": 504717,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIFa4y4I3wz1HPFAe38p5C0LYZ2r4y/ir7JPfeIQrF/d3AiA0033Sgw9eROKhMKQbaSOUQ7T+bMTXYo5v5UsDM0TJfQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "prateush04",
+        "email": "prateushsharma@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "prateush04",
+            "email": "prateushsharma@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/0g-agent-kit_2.2.0_1759015442543_0.9940292720901722"
+    },
+    "_hasShrinkwrap": false
+}

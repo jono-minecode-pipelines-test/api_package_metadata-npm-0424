@@ -1,0 +1,49 @@
+{
+    "name": "0grgdeghrt00",
+    "version": "2.0.0",
+    "description": "hat search",
+    "main": "inddddex.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "ISC"
+    },
+    "license": "MIT",
+    "keywords": [
+        "@"
+    ],
+    "_id": "0grgdeghrt00@2.0.0",
+    "_nodeVersion": "14.19.1",
+    "_npmVersion": "8.6.0",
+    "dist": {
+        "integrity": "sha512-QvATojYjizMEBvJxlacyd9C+remKnWekT3/rWzf780JMdtqxTEWZfRuJE8jty0zHXyKG3ICPhBy886rBpH4arg==",
+        "shasum": "79a922be54412e5acc615a2dca1183c2b7a8ace7",
+        "tarball": "https://registry.npmjs.org/0grgdeghrt00/-/0grgdeghrt00-2.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 253,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDD7sSGuqRMZ5gaJYNoo4dT59+FRiwsvCmjCUqAH0hy3wIgCaxhYvWg27C6I2RbTw0U/OUij6G1uM12hqMdUeUNTOE="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiZ+yYACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpqKw/+OHmqcRSwsvbX5qP0MujQPsTpMiRg1E2YGPKakuA1Tyl2R55H\r\nKfL1bY9f09zSpyLHwO95e9SmmFVFM8LPejxRxPC5ST4mqPIs5/6yVGbKhHG/\r\nxEa6jSI0jE2JSrdzpN/WZKl3240VnvDrrcS6BQsirIBQ49r4zzl8kvhIBpzx\r\nikM6Ygx7cVt0nJDAf4JbCB4AWw1eoI0xuPgfyrWtF0Dgj235twLK1ocjgDj7\r\nYi3grewjAPA+yr0XGpQ1yO3jPbEmVUkHMCUXQfL6zCRtQ0JfweJhPjziXkVv\r\n88kBUDzHOxNZUGCcPTwBYVcI1hQomnqto6QGfXx4RqZzO+93uru7PfpUlyia\r\nbGgiYZ5rxcBQrHBwZbpFQ15beZziaSopzxQxs5PID3Ro/HzyBJQ10X4I9QpB\r\nRLx+L/rUFCJ9QgcsZLSMuog6vEr38wkeMSSQnF6/BmK7BqtXOu2ksNbj1Mnc\r\naQGEag0wnVbKoUzsP+1clDPK/1nfhUPmRN65vBkuQa7eYqR6Bt6mey5Us0kp\r\nJO4yMVY+KYLKg4RyEp73rHlgXMiDOSlVekMFqTt7KiKz6e4pSUjbHdqW6/qk\r\n0TZdPJ8FsUdTiev5/E26oZwVkm/s0m27FYCq3KXk7WcH7MsOfqbRcSqdwKl1\r\n/WGs2p74DBIGDlu3gSOHKIYqAzZZrfrDDzY=\r\n=zaHe\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "bobobo10",
+        "email": "djohn10@protonmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "bobobo10",
+            "email": "djohn10@protonmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0grgdeghrt00_2.0.0_1650977943892_0.23810225424591702"
+    },
+    "_hasShrinkwrap": false
+}

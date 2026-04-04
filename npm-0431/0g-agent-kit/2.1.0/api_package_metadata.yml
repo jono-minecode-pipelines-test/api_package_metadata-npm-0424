@@ -1,0 +1,63 @@
+{
+    "name": "0g-agent-kit",
+    "version": "2.1.0",
+    "keywords": [],
+    "author": {
+        "name": "Power House"
+    },
+    "license": "MIT",
+    "_id": "0g-agent-kit@2.1.0",
+    "maintainers": [
+        {
+            "name": "prateush04",
+            "email": "prateushsharma@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/dumprahul/erc4008#readme",
+    "bugs": {
+        "url": "https://github.com/dumprahul/erc4008/issues"
+    },
+    "dist": {
+        "shasum": "93f04d1e2910aaf4f1c87566b2e56e3587e42b6e",
+        "tarball": "https://registry.npmjs.org/0g-agent-kit/-/0g-agent-kit-2.1.0.tgz",
+        "fileCount": 38,
+        "integrity": "sha512-JjargGcdQwkLaLqEFMkqTGGkjDBz0lQ0lZBTkGXjs8Si1u+t/nyAxycNtgfqaW+44jp4ueEwYdp9BSClJkMDUw==",
+        "signatures": [
+            {
+                "sig": "MEUCIQD3hEEkLsmLjPC0VV56CvPSKLEM3ArdaXS9WV9r4YUQ9gIgFEWKLBRnJnIM1ppqICIhhFqRbckv5Z0MoceJLNIuhrI=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 510237
+    },
+    "main": "src/index.js",
+    "type": "module",
+    "gitHead": "cb6b168432669b5169130a97306154fb203e817f",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "prateush04",
+        "email": "prateushsharma@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/dumprahul/erc4008.git",
+        "type": "git"
+    },
+    "_npmVersion": "10.9.3",
+    "description": "0g agent kit powered by Power House",
+    "directories": {},
+    "_nodeVersion": "22.18.0",
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.2",
+        "ethers": "^6.15.0",
+        "express": "^5.1.0",
+        "groq-sdk": "^0.32.0"
+    },
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0g-agent-kit_2.1.0_1759002603371_0.1061732691319699",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

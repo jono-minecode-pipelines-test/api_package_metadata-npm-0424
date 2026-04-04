@@ -1,0 +1,45 @@
+{
+    "name": "042vcz",
+    "version": "3.3.1",
+    "description": "042vcz",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "robertlewis52o5"
+    },
+    "license": "ISC",
+    "_id": "042vcz@3.3.1",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-4cVUeMRrXalRS5CR+lkXPMMoUMePucRsdAW1w+Ieex0PnQTqTwugHDZFTZvzkKLQ3L/aoAblsy3X5ZIMMR/ydA==",
+        "shasum": "ed69212bb20541a729576b798b49b816f251abed",
+        "tarball": "https://registry.npmjs.org/042vcz/-/042vcz-3.3.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 753,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDcYVJ1xwPGAIBNM6RzyfyAV/HbMwHCs9wXMeXiLyLN2AIhAK/FXYbEmULRPB60mIFDxJ2/BxPmEQ1PRhWBaQjYuZcc"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "robertlewis52o5",
+        "email": "robertlewis52o5@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "robertlewis52o5",
+            "email": "robertlewis52o5@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/042vcz_3.3.1_1683403470953_0.2380254451137005"
+    },
+    "_hasShrinkwrap": false
+}

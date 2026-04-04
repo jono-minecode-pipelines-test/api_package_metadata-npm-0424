@@ -1,0 +1,45 @@
+{
+    "name": "0673qo",
+    "version": "3.1.1",
+    "description": "0673qo",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "stevenlewis67wo"
+    },
+    "license": "ISC",
+    "_id": "0673qo@3.1.1",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-PXRcGosoIiNX72okDpIuH9Qfjauoqccf2Vf4fYNiAUoKMVGl8mUS7J4syKbcY+RI7fGR2gzVx90FGRZh1fflDQ==",
+        "shasum": "c73550aab48cfa4c72ede9051aa27f79afdd6b7c",
+        "tarball": "https://registry.npmjs.org/0673qo/-/0673qo-3.1.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 800,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCucgwHFqat+P//5zyvjCi4/LLCQrhA2JV+eu3h7VSv9AIhAMLN5kQCQTJEFyDjJ1/CRPiLgH2Ja56YRJmh7tOm/7C7"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "stevenlewis67wo",
+        "email": "stevenlewis67wo@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "stevenlewis67wo",
+            "email": "stevenlewis67wo@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0673qo_3.1.1_1683453835060_0.5587019466104917"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,49 @@
+{
+    "name": "06_nht_math00",
+    "version": "1.1.0",
+    "description": "a js registry",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "nht",
+        "math",
+        "JavaScript"
+    ],
+    "author": "",
+    "license": "ISC",
+    "_id": "06_nht_math00@1.1.0",
+    "_nodeVersion": "16.15.1",
+    "_npmVersion": "8.17.0",
+    "dist": {
+        "integrity": "sha512-BT6MDEwnfaOJdAZVtM2xLoQyokUs+0HnjScVMtfDA5UOeh24eosEGWfuHZStCGwGN4d7534RaWQRAIp8tlub0Q==",
+        "shasum": "8110acec0bfe949e7658ed3c04b67f74ec2d30f0",
+        "tarball": "https://registry.npmjs.org/06_nht_math00/-/06_nht_math00-1.1.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 663,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIG5l+SGaxGjecBIon2rl1DHC5ikVAH2tIa2hOQMluDy7AiB32QYcSKXrYLw0zqjzxqn9a+jgm68uxgIWM9oXTf9mQg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi+ghjACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrDqg/9EPo8iXlGjQs2BMnesHaHWSONwQPpJF8WcTsn7Yq1URBva977\r\nhjUircYFrnoCdIz0igth1vXNV/IW0y+OGAjaaf+R84VlHc5QHSUHqvWBrkfd\r\nk+NMWo1nhtzl2z9ovnh6EZ987s1Ha26uRy4I6mBH3NYhxm89LcLjGXagc1mf\r\nTAFX/XwdSg4w7X9Q76DI2gXnWKsdTn6RCLItHQ8i3ybTHzOiUWTCTnN98cNd\r\nhAmjn9K47TLSsbiX32WyP9Dv5+sjvXOHUH3fjW1RTLIdzxXFFJz0y+yPCbco\r\npoTUI6P28t8wVl7aABr26H/50RAp+9qUm9s+5T2wXMRVo3M/EeputVcFORhR\r\ncTcxRei0akoCnB6eZjmKrg1CVhdmWhxRZfnkii/7z4qHl2UTlrXCfUlFFrGm\r\ncphAqHObuXybrZrEUreY15I1tQzhda4MLE1Mylqtu+TAD1CNGrDMb6SCIxaa\r\nfa/a7Y6RiU6hiNuZbx1KZcWWq8xSOxjO5aWx9BqA7yOmfC1znRgKOhUxdJ4f\r\nH78RuyPR6XHStTDrTYhyRmr5QR1HBMYtpOLw4Bbp7EcEKztQ3a86Ipe/VEu/\r\nZr+PZTzT84OMONDZLlN93tcjJvENDK21Eewoc15FfZFqnhaYEKq3AO4hqxO5\r\nAtVBwObDF86sm3i/TaXZdnmYJX77R80n3NI=\r\n=9fJW\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "nhtcoder",
+        "email": "1743178231@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nhtcoder",
+            "email": "1743178231@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06_nht_math00_1.1.0_1660553314909_0.08516406848762648"
+    },
+    "_hasShrinkwrap": false
+}

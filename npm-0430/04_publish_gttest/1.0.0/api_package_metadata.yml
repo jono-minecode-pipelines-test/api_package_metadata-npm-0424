@@ -1,0 +1,48 @@
+{
+    "name": "04_publish_gttest",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "There are nothing!"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "04_publish_gttest@1.0.0",
+    "_nodeVersion": "14.16.1",
+    "_npmVersion": "7.22.0",
+    "dist": {
+        "integrity": "sha512-tKL+mp0igwOBMhXin51AqCqUZIIiVajkjonkYqY7AeGcsvZ6pr2HJkao1vZ2hvvKcetZxeQCK2qEYJkBwctGYA==",
+        "shasum": "8ba7e99ca5a868d9ca29faac85faba0e184505c7",
+        "tarball": "https://registry.npmjs.org/04_publish_gttest/-/04_publish_gttest-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 383,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhNyu1CRA9TVsSAnZWagAAIgQP/38DwMxW+ovYbnalBp8c\nt/knPt8uIafwlgYVnrwQsa1joBgNk3cZ0DwzwMtV/oP9LZAGqJNT1VnAz4qX\nuBpGTS7XWqFQ1KPkEIBZMrsFOz5NeiOv/5gX0JkVcRadJhWXiwybsCHP7rNp\nJDDaRM9eBORXgu9cskw1yVWEAaMEgX/mmdajksz6HpJ6ZTgDPHah6JRbs1ua\n6jWxAH2hVTl7Y+3wsj1cE+axnkNuLwArs2w+PDF9Tt/LXtdqMlHwrbm6gW9O\nzvoa4/4erS8IGhnwY7MwchAnOQ3HDPyZvolcsT2jsStnYOmvlTfwb4mZ3JSE\na0T5eFfd0U5fX3frTBylzD1zdcpuT7q8TTcUcxTSMsXrUfGtTlKErc75muOc\nntHANpYZsldbKFijlsl9AQfg93w4qHJjMFPzQfOR29NJjrCQ5wF74r5Et+IO\nuPgvCSw+Jup9u26rPfj961TwNGlKFLedvvmWTkr2Itw8Fu9xKxj/eq71A0Dq\nWHzIAhomAsk6lhHtYzVSs7PuVBEjpa8wAOM9HxfTSjrUjEny/hrSHyZXXvtr\nqqzKFcbAXUnBqOSqbiwE3gG/4qneKTa66EygLFBEATcOzCma4eFZIxnRAfxX\nsKNhrdNvV/vEdFggtYEblhzeUkYupF5A3utKuGnw7bJIoZJ+ae7660x5BuQF\nsg4j\r\n=ZKL5\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC6S6NeE4hZyP7mKdoJ0e20j1bkHu3AZ0S5lIsbSUhMPgIhAMQY85/nKBag1TKkykkPLpMTQKOpgbMHT16PCBiR+HOW"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "gtbox",
+        "email": "gtknows@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "gtbox",
+            "email": "gtknows@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04_publish_gttest_1.0.0_1631005621587_0.37402486804431967"
+    },
+    "_hasShrinkwrap": false
+}
