@@ -1,0 +1,92 @@
+{
+    "name": "0xsodium",
+    "version": "1.32.0",
+    "keywords": [],
+    "license": "Apache-2.0",
+    "_id": "0xsodium@1.32.0",
+    "maintainers": [
+        {
+            "name": "0xsodium1",
+            "email": "r.albert.huang@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/sodiumlabs/sodium.js#readme",
+    "bugs": {
+        "url": "https://github.com/sodiumlabs/sodium.js/issues"
+    },
+    "dist": {
+        "shasum": "e0d0102774375e484846faac394de8e6d00ba7b4",
+        "tarball": "https://registry.npmjs.org/0xsodium/-/0xsodium-1.32.0.tgz",
+        "fileCount": 29,
+        "integrity": "sha512-aaPg6DZnCrVOkJXKgbNqbPLkiMi46XqyJIK7MXvfZ5FLxjcsQQnwFV3mEZXdJ5Ol0LvOG0w9cXdf62SrH07Y4w==",
+        "signatures": [
+            {
+                "sig": "MEUCIQDJ3j58PDyHejCE6bxOjVS+ylAcLgP+qjWz+HhVlH7HBAIgF0pcrxCnfOREvOEqLFmTr/sff+Gv4BMzt2kq3yFuwok=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 20923
+    },
+    "main": "dist/0xsodium.cjs.js",
+    "types": "./dist/0xsodium.cjs.d.ts",
+    "module": "dist/0xsodium.esm.js",
+    "source": "src/index.ts",
+    "gitHead": "139624854e04c91e571e460e82fcb2e706f2e1e8",
+    "scripts": {
+        "test": "yarn test:concurrently 'yarn test:run'",
+        "test:run": "TS_NODE_PROJECT=../../tsconfig.test.json ava --serial --fail-fast --timeout 5m",
+        "test:only": "yarn test:run --match",
+        "typecheck": "tsc --noEmit",
+        "test:watch": "yarn test:run --watch",
+        "test:server": "webpack serve --config tests/webpack.config.js",
+        "test:server2": "PORT=8888 webpack serve --config tests/webpack.config.js",
+        "start:ganache": "ganache-cli --chainId ${npm_package_config_ganacheChainID} --networkId ${npm_package_config_ganacheChainID} --port ${npm_package_config_ganachePort} --gasLimit ${npm_package_config_ganacheGasLimit} --gasPrice ${npm_package_config_ganacheGasPrice} --defaultBalanceEther ${npm_package_config_etherBalance} --deterministic --mnemonic \"${npm_package_config_mnemonic}\" ${npm_package_config_extra}",
+        "start:hardhat": "yarn run hardhat node --hostname 0.0.0.0",
+        "start:ganache2": "ganache-cli --chainId 31338 --networkId 31338 --port 9545 --gasLimit ${npm_package_config_ganacheGasLimit} --gasPrice ${npm_package_config_ganacheGasPrice} --defaultBalanceEther ${npm_package_config_etherBalance} --deterministic --mnemonic \"${npm_package_config_mnemonic}\" ${npm_package_config_extra}",
+        "start:hardhat2": "yarn run hardhat --config hardhat2.config.js node --hostname 0.0.0.0 --port 9545",
+        "test:concurrently": "concurrently -k --success first 'yarn test:server' 'yarn start:hardhat' 'yarn start:hardhat2'",
+        "start:ganache:verbose": "yarn run start:ganache --verbose",
+        "start:hardhat:verbose": "yarn run hardhat --verbose node --hostname 0.0.0.0",
+        "start:ganache2:verbose": "yarn run start:ganache2 --verbose",
+        "start:hardhat2:verbose": "yarn run hardhat --config hardhat2.config.js --verbose node --hostname 0.0.0.0 --port 9545"
+    },
+    "_npmUser": {
+        "name": "0xsodium1",
+        "email": "r.albert.huang@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/sodiumlabs/sodium.js.git",
+        "type": "git"
+    },
+    "_npmVersion": "8.19.4",
+    "description": "Sodium: simple & powerful Ethereum development library and Web-based smart wallet",
+    "directories": {},
+    "_nodeVersion": "16.20.0",
+    "dependencies": {
+        "ethers": "^5.7.0",
+        "@0xsodium/abi": "^1.33.0",
+        "@0xsodium/auth": "^1.33.0",
+        "@0xsodium/guard": "^1.17.0",
+        "@0xsodium/utils": "^1.33.0",
+        "@0xsodium/config": "^1.33.0",
+        "@0xsodium/wallet": "^1.33.0",
+        "@0xsodium/network": "^1.33.0",
+        "@0xsodium/provider": "^1.33.0",
+        "@0xsodium/multicall": "^1.33.0",
+        "@0xsodium/transactions": "^1.33.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "hardhat": "2.1.2",
+        "webpack": "^5.65.0",
+        "webpack-cli": "^4.6.0",
+        "babel-loader": "^8.2.3",
+        "webpack-dev-server": "^3.11.2",
+        "html-webpack-plugin": "^5.3.1",
+        "@babel/plugin-transform-runtime": "^7.16.10"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0xsodium_1.32.0_1690523631108_0.9518705254297328",
+        "host": "s3://npm-registry-packages"
+    }
+}

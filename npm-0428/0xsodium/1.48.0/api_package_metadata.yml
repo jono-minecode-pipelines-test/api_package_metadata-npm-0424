@@ -1,0 +1,92 @@
+{
+    "name": "0xsodium",
+    "version": "1.48.0",
+    "description": "Sodium: simple & powerful Ethereum development library and Web-based smart wallet",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/sodiumlabs/sodium.js.git"
+    },
+    "source": "src/index.ts",
+    "main": "dist/0xsodium.cjs.js",
+    "module": "dist/0xsodium.esm.js",
+    "license": "Apache-2.0",
+    "scripts": {
+        "test": "yarn test:concurrently 'yarn test:run'",
+        "test:run": "TS_NODE_PROJECT=../../tsconfig.test.json ava --serial --fail-fast --timeout 5m",
+        "test:only": "yarn test:run --match",
+        "test:watch": "yarn test:run --watch",
+        "test:server": "webpack serve --config tests/webpack.config.js",
+        "test:server2": "PORT=8888 webpack serve --config tests/webpack.config.js",
+        "test:concurrently": "concurrently -k --success first 'yarn test:server' 'yarn start:hardhat' 'yarn start:hardhat2'",
+        "start:hardhat": "yarn run hardhat node --hostname 0.0.0.0",
+        "start:hardhat:verbose": "yarn run hardhat --verbose node --hostname 0.0.0.0",
+        "start:hardhat2": "yarn run hardhat --config hardhat2.config.js node --hostname 0.0.0.0 --port 9545",
+        "start:hardhat2:verbose": "yarn run hardhat --config hardhat2.config.js --verbose node --hostname 0.0.0.0 --port 9545",
+        "start:ganache": "ganache-cli --chainId ${npm_package_config_ganacheChainID} --networkId ${npm_package_config_ganacheChainID} --port ${npm_package_config_ganachePort} --gasLimit ${npm_package_config_ganacheGasLimit} --gasPrice ${npm_package_config_ganacheGasPrice} --defaultBalanceEther ${npm_package_config_etherBalance} --deterministic --mnemonic \"${npm_package_config_mnemonic}\" ${npm_package_config_extra}",
+        "start:ganache:verbose": "yarn run start:ganache --verbose",
+        "start:ganache2": "ganache-cli --chainId 31338 --networkId 31338 --port 9545 --gasLimit ${npm_package_config_ganacheGasLimit} --gasPrice ${npm_package_config_ganacheGasPrice} --defaultBalanceEther ${npm_package_config_etherBalance} --deterministic --mnemonic \"${npm_package_config_mnemonic}\" ${npm_package_config_extra}",
+        "start:ganache2:verbose": "yarn run start:ganache2 --verbose",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@0xsodium/abi": "^1.49.0",
+        "@0xsodium/auth": "^1.49.0",
+        "@0xsodium/config": "^1.49.0",
+        "@0xsodium/guard": "^1.17.0",
+        "@0xsodium/multicall": "^1.49.0",
+        "@0xsodium/network": "^1.49.0",
+        "@0xsodium/provider": "^1.49.0",
+        "@0xsodium/transactions": "^1.49.0",
+        "@0xsodium/utils": "^1.49.0",
+        "@0xsodium/wallet": "^1.49.0",
+        "ethers": "^5.7.0"
+    },
+    "devDependencies": {
+        "@babel/plugin-transform-runtime": "^7.16.10",
+        "babel-loader": "^8.2.3",
+        "hardhat": "2.1.2",
+        "html-webpack-plugin": "^5.3.1",
+        "webpack": "^5.65.0",
+        "webpack-cli": "^4.6.0",
+        "webpack-dev-server": "^3.11.2"
+    },
+    "keywords": [],
+    "_id": "0xsodium@1.48.0",
+    "gitHead": "13358baea5c040f3d736682dac2f0eded3e3851b",
+    "types": "./dist/0xsodium.cjs.d.ts",
+    "bugs": {
+        "url": "https://github.com/sodiumlabs/sodium.js/issues"
+    },
+    "homepage": "https://github.com/sodiumlabs/sodium.js#readme",
+    "_nodeVersion": "14.18.2",
+    "_npmVersion": "9.8.1",
+    "dist": {
+        "integrity": "sha512-JZdWcnBPcND/TOre5g5Ta4O+oM0loKJ32Ua+uTPCKU4y+u1uk1qsOkY2jth0rhBftcy/tiJCX7OWCe7RTSDQ5w==",
+        "shasum": "cca90149ed243c116d6166466e13118a5662dc1b",
+        "tarball": "https://registry.npmjs.org/0xsodium/-/0xsodium-1.48.0.tgz",
+        "fileCount": 29,
+        "unpackedSize": 20923,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDH+XtIOLgG44ZDGidxDNDMZ51XfjfIIrkvvwlPMAPNcgIgQ2d2HrssjJl2N/ChWc9QkiewEUBPb1tdEWouMNCXrUA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "0xsodium1",
+        "email": "r.albert.huang@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0xsodium1",
+            "email": "r.albert.huang@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xsodium_1.48.0_1718085526492_0.8348506092099723"
+    },
+    "_hasShrinkwrap": false
+}

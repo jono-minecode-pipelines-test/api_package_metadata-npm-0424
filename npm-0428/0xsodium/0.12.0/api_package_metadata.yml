@@ -1,0 +1,91 @@
+{
+    "name": "0xsodium",
+    "version": "0.12.0",
+    "keywords": [],
+    "license": "Apache-2.0",
+    "_id": "0xsodium@0.12.0",
+    "maintainers": [
+        {
+            "name": "0xsodium1",
+            "email": "r.albert.huang@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/sodiumlabs/sodium.js#readme",
+    "bugs": {
+        "url": "https://github.com/sodiumlabs/sodium.js/issues"
+    },
+    "dist": {
+        "shasum": "7d249936b3c0ba7f4a743fdb903e23330027e476",
+        "tarball": "https://registry.npmjs.org/0xsodium/-/0xsodium-0.12.0.tgz",
+        "fileCount": 30,
+        "integrity": "sha512-ShDf7s/0KqszdWeVA9XEKhT1EZ7VpTvMqJ/RTPtiOBhY0c2IB6qTr4dnaW7hmtV6fe5pVipRb9fK7tWajRFI+g==",
+        "signatures": [
+            {
+                "sig": "MEUCIQDLz9XPAcQGGHsapuzR0rrEK/swCLGDdbP79kM5b5pu+AIgAYBzzFccCqyIeTfabjViLJsrEKNIe/3QE254CoGZWhI=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 25360,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjvYVmACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmr64w/+KTl+yDCDfL/3T3BSkrlayasoZr7rvpGQ+gOvV76wrHlU37f0\r\nmH98SbAmV1UKh1Kj3Q8zZTVFm9TQVRKCfArRLJ+cIZZQCIpJWcno2AwNl5NA\r\nsVajS/H7AQE3TFM/yXd6eiWl8gEJJmoFT33dTidHb+pLe7RPlU1AOh49wfG+\r\n87FpbW82wFmBgbCEI0Xn0G29NTi1x9WsoEnnXQ6TC39vSqirv+QEVoX5tNkP\r\nKOv/OjeW7tGkGIVhUA8Ui/0bE6Jod2C4cpDnSFTLBdb2//iq+SkgO7cVu8yj\r\nu8a1rafZe5yxWy+tKTCvM6agAPWGkk2NlNn2TLKwQ5ia+72vv5tU9XbivPqJ\r\n1Ak+8+julttPa9YlUxhmRBMTTGedH4OruFaU7ru/XRf7uMDyryKXpyaIDUoU\r\n3FAr3htcFYLDyfs73pgvHMDop7X0m5BiSwQZ/NcqkoqImmyIs/tdh2jSMNpl\r\nG4UKoSbnJLeCjo3zzDYvp6lTAWst44MmUrJcuoQwt8JkjEfZA21lghZ57mml\r\n5PCPM3YDXBZGvHu35+hidSkmSwiqtdj5Dmt/o2uA77e+KN5NWtLOlex715ZF\r\n33FaCh9NWSgn6T6UXYHYNwiY5SYbwgH7FWDkoT8uGdjnKhWsgbGsTJIZiTGI\r\ne5nsbPpSleyLGGKFH/ju75/1WdQMTe+n8YI=\r\n=x1zA\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "main": "dist/0xsodium.cjs.js",
+    "module": "dist/0xsodium.esm.js",
+    "source": "src/index.ts",
+    "scripts": {
+        "test": "yarn test:concurrently 'yarn test:run'",
+        "test:run": "TS_NODE_PROJECT=../../tsconfig.test.json ava --serial --fail-fast --timeout 5m",
+        "test:only": "yarn test:run --match",
+        "typecheck": "tsc --noEmit",
+        "test:watch": "yarn test:run --watch",
+        "test:server": "webpack serve --config tests/webpack.config.js",
+        "test:server2": "PORT=8888 webpack serve --config tests/webpack.config.js",
+        "start:ganache": "ganache-cli --chainId ${npm_package_config_ganacheChainID} --networkId ${npm_package_config_ganacheChainID} --port ${npm_package_config_ganachePort} --gasLimit ${npm_package_config_ganacheGasLimit} --gasPrice ${npm_package_config_ganacheGasPrice} --defaultBalanceEther ${npm_package_config_etherBalance} --deterministic --mnemonic \"${npm_package_config_mnemonic}\" ${npm_package_config_extra}",
+        "start:hardhat": "yarn run hardhat node --hostname 0.0.0.0",
+        "start:ganache2": "ganache-cli --chainId 31338 --networkId 31338 --port 9545 --gasLimit ${npm_package_config_ganacheGasLimit} --gasPrice ${npm_package_config_ganacheGasPrice} --defaultBalanceEther ${npm_package_config_etherBalance} --deterministic --mnemonic \"${npm_package_config_mnemonic}\" ${npm_package_config_extra}",
+        "start:hardhat2": "yarn run hardhat --config hardhat2.config.js node --hostname 0.0.0.0 --port 9545",
+        "test:concurrently": "concurrently -k --success first 'yarn test:server' 'yarn start:hardhat' 'yarn start:hardhat2'",
+        "start:ganache:verbose": "yarn run start:ganache --verbose",
+        "start:hardhat:verbose": "yarn run hardhat --verbose node --hostname 0.0.0.0",
+        "start:ganache2:verbose": "yarn run start:ganache2 --verbose",
+        "start:hardhat2:verbose": "yarn run hardhat --config hardhat2.config.js --verbose node --hostname 0.0.0.0 --port 9545"
+    },
+    "_npmUser": {
+        "name": "0xsodium1",
+        "email": "r.albert.huang@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/sodiumlabs/sodium.js.git",
+        "type": "git"
+    },
+    "_npmVersion": "6.14.15",
+    "description": "Sodium: simple & powerful Ethereum development library and Web-based smart wallet",
+    "directories": {},
+    "_nodeVersion": "14.18.2",
+    "dependencies": {
+        "ethers": "^5.7.0",
+        "@0xsodium/abi": "^0.12.0",
+        "@0xsodium/auth": "^0.12.0",
+        "@0xsodium/guard": "^0.12.0",
+        "@0xsodium/utils": "^0.12.0",
+        "@0xsodium/config": "^0.12.0",
+        "@0xsodium/wallet": "^0.12.0",
+        "@0xsodium/network": "^0.12.0",
+        "@0xsodium/provider": "^0.12.0",
+        "@0xsodium/multicall": "^0.12.0",
+        "@0xsodium/transactions": "^0.12.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "hardhat": "2.1.2",
+        "webpack": "^5.65.0",
+        "webpack-cli": "^4.6.0",
+        "babel-loader": "^8.2.3",
+        "webpack-dev-server": "^3.11.2",
+        "html-webpack-plugin": "^5.3.1",
+        "@babel/plugin-transform-runtime": "^7.16.10"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0xsodium_0.12.0_1673364838749_0.09035818408669938",
+        "host": "s3://npm-registry-packages"
+    }
+}
