@@ -1,0 +1,55 @@
+{
+    "name": "1967-calculator",
+    "version": "1.0.0",
+    "description": "calculator wiyh typescript nodejs and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1967-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "muhaamad"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.18"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1967-calculator@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.4.0",
+    "dist": {
+        "integrity": "sha512-dRRevoZjmbrDVKdNViBzYcx/I6Vpkwv5qtmmVqNAvXwj2PmwnRn/wq6VPjEJ3hINuYHV7Xa0alyKrIo/qWTTug==",
+        "shasum": "6db765059ef8ac782607878a3415d4e0c4241479",
+        "tarball": "https://registry.npmjs.org/1967-calculator/-/1967-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14646,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFmJrWLUlVboiemTfwVZeHunpwVcCLx1sVT/4Mp/QXSxAiEAhTvE39nSfV9hc862msK/2q0XWUvekrWwBFNmHDhKgE8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muhammadsharjeel1",
+        "email": "dhmnaeem786@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muhammadsharjeel1",
+            "email": "dhmnaeem786@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1967-calculator_1.0.0_1713126963426_0.8883526522266034"
+    },
+    "_hasShrinkwrap": false
+}

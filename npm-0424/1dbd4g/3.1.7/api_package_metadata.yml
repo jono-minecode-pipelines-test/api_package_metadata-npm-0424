@@ -1,0 +1,45 @@
+{
+    "name": "1dbd4g",
+    "version": "3.1.7",
+    "description": "1dbd4g",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jasongonzalez89np"
+    },
+    "license": "ISC",
+    "_id": "1dbd4g@3.1.7",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-mfqtEnNbDLKZ9CBtfQHpxBFrdRna6v8xC5/RXs5aKzvrhbHF3Oh5q/fxyp8a6MWBFIE5IjraSntLOlwiPmAGCA==",
+        "shasum": "94a16439323402a7ff442ba392eaaf40913a8ca0",
+        "tarball": "https://registry.npmjs.org/1dbd4g/-/1dbd4g-3.1.7.tgz",
+        "fileCount": 2,
+        "unpackedSize": 787,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCE6fwn4N/D9/Kkc5Tao0ioCQuFIIOpPV7ZPPqWoF1p3wIgflAUujskAmQvDTLyntj0Nzf32eQUR4aofgV+R+6Zyo8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jasongonzalez89np",
+        "email": "jasongonzalez89np@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jasongonzalez89np",
+            "email": "jasongonzalez89np@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1dbd4g_3.1.7_1683365010990_0.31383719775192076"
+    },
+    "_hasShrinkwrap": false
+}

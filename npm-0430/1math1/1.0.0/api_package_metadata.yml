@@ -1,0 +1,43 @@
+{
+    "name": "1math1",
+    "version": "1.0.0",
+    "_id": "1math1@1.0.0",
+    "maintainers": [
+        {
+            "name": "atarjun007",
+            "email": "thakurarjun2000@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "29a0d09f05c607a3ed4d30b44593a5c9d8b7719a",
+        "tarball": "https://registry.npmjs.org/1math1/-/1math1-1.0.0.tgz",
+        "fileCount": 3,
+        "integrity": "sha512-BXiZlby49zSPUM2JNnYCHkFtJaSwuewQkt/Asxi0Br8kT0LlGqw/FNoEWhkLiVsDf7jnLcs6YmAQnNlAmUgEFA==",
+        "signatures": [
+            {
+                "sig": "MEQCIACwoLJguiaS3mczhJDLT5kHMbWR451BeAIUUcnQELC3AiA3IGRsfUzTM4qMuj6Z7EkrewUgFAhMXIqL6OtipECjhA==",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 389
+    },
+    "main": "index.cjs",
+    "type": "commonjs",
+    "module": "index.mjs",
+    "exports": {
+        "import": "./index.mjs",
+        "require": "./index.cjs"
+    },
+    "_npmUser": {
+        "name": "atarjun007",
+        "email": "thakurarjun2000@gmail.com"
+    },
+    "_npmVersion": "11.5.2",
+    "directories": {},
+    "_nodeVersion": "22.15.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1math1_1.0.0_1758187776507_0.3208266294288149",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

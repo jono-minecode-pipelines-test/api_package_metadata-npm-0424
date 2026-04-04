@@ -1,0 +1,45 @@
+{
+    "name": "1hmpal",
+    "version": "3.1.2",
+    "description": "1hmpal",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jameswright53m2"
+    },
+    "license": "ISC",
+    "_id": "1hmpal@3.1.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-8MGifwzT2RVRc8KU8IYBcnLOkZseUnp/IwZs7fZbGcp6+QrSpFrMmeeIsg5TLRPDPtpMGuM7uVBOQwh2VuDYfw==",
+        "shasum": "7dcc87fc3c92b4ecf7befe046008c9ea5ce27c40",
+        "tarball": "https://registry.npmjs.org/1hmpal/-/1hmpal-3.1.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 966,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHr2aqEVjG99VMYrqTT0RPVhwSCPNg837WXmEAl9+05lAiEAqfOShPB6kI9RUDX3TogBPLlgIo5HvnY76yPSlLaZFRY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jameswright53m2",
+        "email": "jameswright53m2@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jameswright53m2",
+            "email": "jameswright53m2@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1hmpal_3.1.2_1683464377950_0.6759422567573905"
+    },
+    "_hasShrinkwrap": false
+}

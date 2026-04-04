@@ -1,0 +1,44 @@
+{
+    "name": "1lnsxsl2rda8",
+    "version": "0.0.0",
+    "description": "A library to load encoding dictionary data",
+    "main": "dict.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1lnsxsl2rda8@0.0.0",
+    "_nodeVersion": "18.18.2",
+    "_npmVersion": "9.8.1",
+    "dist": {
+        "integrity": "sha512-PQl1WPS8k2lEQVA+eObz7rh3bovEzriCUk3Y9s0ZqrZgXUSnrOV17EC8Vk2S3oJ23DztxTYLcFwPvNcwdhEkQg==",
+        "shasum": "4166610e665a6d7fc1293847c6ecc5b6e72a9279",
+        "tarball": "https://registry.npmjs.org/1lnsxsl2rda8/-/1lnsxsl2rda8-0.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 2972101,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCqJfpzBfpG10Wv20yYLvsueqq4r40TpBNbsDVyGPFyBwIgRWRNUWlRp/u/5USMZz8PChTy6h9rYjB0F6qyPNbhmcs="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "happysimplefish",
+        "email": "happysimplefish@demudo.org"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "happysimplefish",
+            "email": "happysimplefish@demudo.org"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1lnsxsl2rda8_0.0.0_1707523207596_0.2564945040165578"
+    },
+    "_hasShrinkwrap": false
+}

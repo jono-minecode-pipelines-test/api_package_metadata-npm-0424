@@ -1,0 +1,82 @@
+{
+    "name": "1c-esb",
+    "version": "0.6.0",
+    "keywords": [
+        "1C:ESB",
+        "1\u0421:\u0428\u0438\u043d\u0430",
+        "1\u0421 \u0428\u0438\u043d\u0430",
+        "rhea"
+    ],
+    "author": {
+        "name": "Anton Safronov",
+        "email": "safer.anton@gmail.com"
+    },
+    "license": "ISC",
+    "_id": "1c-esb@0.6.0",
+    "maintainers": [
+        {
+            "name": "safer-bwd",
+            "email": "safer.anton@gmail.com"
+        }
+    ],
+    "contributors": [
+        {
+            "url": "https://github.com/Rickaro",
+            "name": "Rickaro"
+        }
+    ],
+    "homepage": "https://github.com/safer-bwd/node-1c-esb#readme",
+    "bugs": {
+        "url": "https://github.com/safer-bwd/node-1c-esb/issues"
+    },
+    "dist": {
+        "shasum": "fa477cdca48aa9c3168d319a0344015f2ae26ad6",
+        "tarball": "https://registry.npmjs.org/1c-esb/-/1c-esb-0.6.0.tgz",
+        "fileCount": 6,
+        "integrity": "sha512-FV0OAWHugB+cT121UOh1bmFhLTF8uQiGMXrQZb/bAP9e73IrHMuZX8CHRa3JzEOt1jzZocrlH/uUoDuSt9qkBw==",
+        "signatures": [
+            {
+                "sig": "MEUCIFs2KOwfkzZyOmzx81x0W9q90jgXgDJ+v9/6OM/QoEakAiEAqyJo4U6BzEAYZL3P/lLOiLUs0xQhI+SJTT/rBkDVm+E=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 13316
+    },
+    "main": "src/index.js",
+    "gitHead": "03c19276b75f776f2896c9f7894e7a35b9b0f8b6",
+    "scripts": {
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix"
+    },
+    "_npmUser": {
+        "name": "safer-bwd",
+        "email": "safer.anton@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/safer-bwd/node-1c-esb.git",
+        "type": "git"
+    },
+    "_npmVersion": "6.14.18",
+    "description": "1C:ESB client for Node.js",
+    "directories": {},
+    "_nodeVersion": "14.21.3",
+    "dependencies": {
+        "debug": "^4.3.4",
+        "node-fetch": "^2.7.0",
+        "lodash.merge": "^4.6.2"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "eslint": "^8.57.0",
+        "rhea-promise": "^3.0.1",
+        "eslint-config-airbnb": "^19.0.4",
+        "eslint-plugin-import": "^2.29.1"
+    },
+    "peerDependencies": {
+        "rhea-promise": "^3.0.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1c-esb_0.6.0_1713280187314_0.077482454143734",
+        "host": "s3://npm-registry-packages"
+    }
+}

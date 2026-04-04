@@ -1,0 +1,53 @@
+{
+    "name": "1m-m1-simple-atm",
+    "version": "1.0.3",
+    "main": "simple-atm.js",
+    "type": "module",
+    "bin": {
+        "1m-m1-simple-atm": "simple-atm.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1m-m1-simple-atm@1.0.3",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-NdkSiOrLv1+xvOIrxwQA3tK1uPsuE1K8/z25YWQSHEu2uXiHpQEoMFLkCljU5ZBXTKluRyKSeiR/73TwUconxQ==",
+        "shasum": "2544ed1dc7898db03721001deb4cd045d6a65a64",
+        "tarball": "https://registry.npmjs.org/1m-m1-simple-atm/-/1m-m1-simple-atm-1.0.3.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16472,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCZNxRt4xoe9tVDwiBeynkg0mklHZzxvvpmOnUbwbliHgIhAKf6EfFN2g5lc++oD22IsFDtfJB5+npZZbgAN80Cdpnl"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ameer_hamza_malik",
+        "email": "ahm401613@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ameer_hamza_malik",
+            "email": "ahm401613@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1m-m1-simple-atm_1.0.3_1711791922043_0.5599145086148998"
+    },
+    "_hasShrinkwrap": false
+}

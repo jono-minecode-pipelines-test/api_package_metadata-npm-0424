@@ -1,0 +1,82 @@
+{
+    "name": "1c-esb",
+    "version": "0.7.0",
+    "description": "1C:ESB client for Node.js",
+    "main": "src/index.js",
+    "scripts": {
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/safer-bwd/node-1c-esb.git"
+    },
+    "keywords": [
+        "1C:ESB",
+        "1\u0421:\u0428\u0438\u043d\u0430",
+        "1\u0421 \u0428\u0438\u043d\u0430",
+        "rhea"
+    ],
+    "author": {
+        "name": "Anton Safronov",
+        "email": "safer.anton@gmail.com"
+    },
+    "contributors": [
+        {
+            "name": "Rickaro",
+            "url": "https://github.com/Rickaro"
+        }
+    ],
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/safer-bwd/node-1c-esb/issues"
+    },
+    "homepage": "https://github.com/safer-bwd/node-1c-esb#readme",
+    "peerDependencies": {
+        "rhea-promise": "^3.0.0"
+    },
+    "dependencies": {
+        "debug": "^4.4.0",
+        "lodash.merge": "^4.6.2",
+        "node-fetch": "^2.7.0"
+    },
+    "devDependencies": {
+        "eslint": "^8.57.1",
+        "eslint-config-airbnb": "^19.0.4",
+        "eslint-plugin-import": "^2.31.0",
+        "rhea-promise": "^3.0.3"
+    },
+    "gitHead": "4f50a33d5d3c553749ce29012bd8ef2e240c340e",
+    "_id": "1c-esb@0.7.0",
+    "_nodeVersion": "14.21.3",
+    "_npmVersion": "6.14.18",
+    "dist": {
+        "integrity": "sha512-TDI1D4kf/ubfIf+ob12S98yxOchgkW1EpJk9xMDuc7QlAGXdzuSgCptw0urGlXV/f9PDF4slIgNyLkLD2mjjzA==",
+        "shasum": "123d8ef16ec7684984043c005e812a02b3292887",
+        "tarball": "https://registry.npmjs.org/1c-esb/-/1c-esb-0.7.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 13280,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIBrqzSASGxGQYHsBDVsCDHcP/AbEUab+m4ztQ6MA2fVHAiEAvBIO5vHQdH/6wxXKz7nd8cAipZMiY1tgiRIzuHot2FQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "safer-bwd",
+        "email": "safer.anton@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "safer-bwd",
+            "email": "safer.anton@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1c-esb_0.7.0_1742811968730_0.7031569521848218"
+    },
+    "_hasShrinkwrap": false
+}

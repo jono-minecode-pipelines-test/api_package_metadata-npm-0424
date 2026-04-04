@@ -1,0 +1,45 @@
+{
+    "name": "1904b10.15--",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1904b10.15--@1.0.0",
+    "_nodeVersion": "16.6.1",
+    "_npmVersion": "7.20.3",
+    "dist": {
+        "integrity": "sha512-tMN2iDOcbCq5IXrede0cWSbXDHwTOSuLY/YEAJ51uSKpndPUvIxqSBsgXLE6qobeodzfS4jbBHubBkMHXzTQgg==",
+        "shasum": "4f4814dd472bbd2dd155b8d32865ec46b4c2257e",
+        "tarball": "https://registry.npmjs.org/1904b10.15--/-/1904b10.15---1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 354,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueScCRA9TVsSAnZWagAAJtkP/RuGJec8McOEZHZzUs9l\npCcbLGAHFDO6mNj8jMb/VK2d1wn1DtC2UxvnZpg3x7Q5vtt6YE/igfWMEqvh\nIZeXZ0llD/0FhQ70F+Gb0omisLO+SYUPlioVlCJB/lV+ga8H1IkbDQs0BJDn\ngNZU+k6+9P+p7uzeEu9h9KhyhFMXr0s/7Xdb3Av2TkLFBoTchX329wXefjJY\npldq37nVD2yRyF3R3vFy5LHI+NxrpIFnRlJXCP11Ivtz7PAKyz87MenQnjHT\nsWDkuLGilcrI2uWiJ+0ZTgiQXABzKa4ZOYhniG24Hlmw1QVInW3tZ9PtoimF\naw4Xmff6vPDim6/wqX7bOyj+/9LqVhKrP+f8P0w/Xm9Dycy+fCWD1lrEFT65\nQCfRRqfAvs8OlVQxI4ZpT+gs/BYCayxeXS/xHxCI7HL3M1tRa1Vexee7YEjO\n1tMz9qb3ityMMusOIyrvWZQ3xZsuE6kwBsFCkK+z7B/7J8+lgAuToCYq9xLe\nBUdGGKkyRQStfAkaqBm5cHjuuXbUVeIOMc9qJxGvtkgARPVvNFTuZenwSzke\n8OJzYJveGmYLg4+3Hj7as5LpPwE/IG2TVZuBUS9UpS9Hts9jg0Jy1zXcvL2k\nyJFdVIioPv8mjx7FOk6y9HqxJDz5BNxedmAEcmyYeO3nWFU6rf2gkSk/P/0y\ngr5Y\r\n=xRAs\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDhHz4Ae5fmOb4VEleXcvQv640MLyHCm6p4e6RDMjzviQIhAJ9F4mEmS+jKaXXk24tY9Wa9f4v9mTlB7lmxcCuhHo55"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "changjinglu0605",
+        "email": "1242155862@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "changjinglu0605",
+            "email": "1242155862@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1904b10.15--_1.0.0_1634279995339_0.024515077271638708"
+    },
+    "_hasShrinkwrap": false
+}
