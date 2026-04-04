@@ -1,0 +1,63 @@
+{
+    "name": "0ntdcfnpht",
+    "version": "2.1.0",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "next": "14.1.4",
+        "react": "^18",
+        "react-dom": "^18",
+        "tangdrv": "^1.0.7",
+        "tanrandom": "^2.0.2",
+        "chuyengiawp": "^1.1.0",
+        "tan-md5": "^1.0.2"
+    },
+    "devDependencies": {
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "autoprefixer": "^10.0.1",
+        "eslint": "^8",
+        "eslint-config-next": "14.1.4",
+        "postcss": "^8",
+        "tailwindcss": "^3.3.0",
+        "typescript": "^5"
+    },
+    "description": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "_id": "0ntdcfnpht@2.1.0",
+    "_nodeVersion": "18.16.0",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-MwKS5zZqB6DSy7HbTnOizaTBp4hb1lBUef9LgJiCiTHWoPb0dyQSOYmZny2SlcD+YUtEU7YWr2OLaS/FPD7xIQ==",
+        "shasum": "03c29278fd3995c53b90ed9bcfb17da29f33b6ba",
+        "tarball": "https://registry.npmjs.org/0ntdcfnpht/-/0ntdcfnpht-2.1.0.tgz",
+        "fileCount": 13,
+        "unpackedSize": 38474,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDXHYitztUuDYeaHuMhMpqOw0gN49E+Dfh+LgflcwEsWAIhAIK433FexUr5RjqBt6wnAUMTGGU9Jjy+q2WAdWvJUdog"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "chiricato",
+        "email": "levantan.vn.it@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "chiricato",
+            "email": "levantan.vn.it@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0ntdcfnpht_2.1.0_1714644863557_0.726261113417261"
+    },
+    "_hasShrinkwrap": false
+}
