@@ -1,0 +1,44 @@
+{
+    "name": "01-reconciler",
+    "version": "1.0.0",
+    "description": "Reconsiler is basic attemp to replicate react at the very basic level, It deepens the understanding of how DOM manipulation uner the hood works and how react manages to update the states",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "01-reconciler@1.0.0",
+    "gitHead": "4408d5159436388425493a17705f476494097f8d",
+    "_nodeVersion": "18.17.0",
+    "_npmVersion": "9.8.1",
+    "dist": {
+        "integrity": "sha512-B8/pBcr6FTmLclrbttaf7YWRiHXh7kNMzKkAKPBuFelL9Wa77Gqjbw7ECqe16oi6wrPWIH6CcDamuy8ocykh4g==",
+        "shasum": "db83fdac446d7ded8aaa2f8f9576593495770c2a",
+        "tarball": "https://registry.npmjs.org/01-reconciler/-/01-reconciler-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 8876,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGmL+AwieIB1rJZ6cKQ7o1MVrt1uKrgYltQvtqSvNf8CAiEAjlVNNYVxCfuttnoTx5BWK7NpTQ0YV9dpjJCQYUbXDWY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "celestial-cribe",
+        "email": "abhishek.solanki1110@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "celestial-cribe",
+            "email": "abhishek.solanki1110@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01-reconciler_1.0.0_1692101624956_0.21167861915646569"
+    },
+    "_hasShrinkwrap": false
+}

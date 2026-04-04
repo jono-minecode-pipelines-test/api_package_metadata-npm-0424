@@ -1,0 +1,55 @@
+{
+    "name": "010m-calculator-simple",
+    "version": "1.0.0",
+    "description": "simple calculator with typeScript ,node js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "010m-calculator-simple": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Ali"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "010m-calculator-simple@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-Mgn6nZp85OsLt8cdFRzh/Kc0dxWk/B9/dmuTtgoybMxnWfcauRM6zkjOw+MesUMS6QDsG2r0ihH0VSHITOHHyA==",
+        "shasum": "a224935a8003f89ca66d2327a4ac86b213324382",
+        "tarball": "https://registry.npmjs.org/010m-calculator-simple/-/010m-calculator-simple-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14621,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDAp0w73ovKtII0qIPWqFoC5Ps7SN9Z6odNoxSy0rTfVwIgClboLAtmoWa+tPpCPeL4ZvK8S9gTCiuQbWZBMAmIMUo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ali-4",
+        "email": "johnalirozee@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ali-4",
+            "email": "johnalirozee@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/010m-calculator-simple_1.0.0_1715183177661_0.573119173792179"
+    },
+    "_hasShrinkwrap": false
+}

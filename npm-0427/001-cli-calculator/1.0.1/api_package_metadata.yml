@@ -1,0 +1,55 @@
+{
+    "name": "001-cli-calculator",
+    "version": "1.0.1",
+    "description": "This is cli calculator use node.js",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "001-cli-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Gulzaman Arain"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^12.1.0"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "001-cli-calculator@1.0.1",
+    "_nodeVersion": "20.16.0",
+    "_npmVersion": "10.8.1",
+    "dist": {
+        "integrity": "sha512-q0iwR3qIAEDVhlN4IwKPfUfye/UlR9hrgsJ25EmgYPU0MwL5IqMdM119lSo28gDKtnfCu1UIVYdpyGOp2C9QHg==",
+        "shasum": "ab12d129916cade71153aa7e45a7381de726991e",
+        "tarball": "https://registry.npmjs.org/001-cli-calculator/-/001-cli-calculator-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14669,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDXl9WixlEaVaLa1pTLQQ9FUp4VSE8VhSPQzgaBHfATpgIgKjE3v6DSDKScAqoY1bUX/He+KiiOTgooEUogKPWxMds="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "gulzaman",
+        "email": "gulzamanarain77@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "gulzaman",
+            "email": "gulzamanarain77@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/001-cli-calculator_1.0.1_1733533906201_0.2293711782907144"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,53 @@
+{
+    "name": "-123m--hword-counter",
+    "version": "1.1.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-123m--hword-counter": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-123m--hword-counter@1.1.0",
+    "_nodeVersion": "21.7.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-7jy4evvKqh+YK9r8FTqgfyeyA0CpKPn8eorGW0QqvrSuuSi8ENtiOndd9HMU9b76LSGD/1h6Te7K9mF94wWtCw==",
+        "shasum": "1de0e1b6b0a05356033fe2bf652901fa3d893505",
+        "tarball": "https://registry.npmjs.org/-123m--hword-counter/-/-123m--hword-counter-1.1.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14330,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDecdAEpsE+fSqv7R4YgHsOW8EoqESXhLDLSRCwwB21DQIgX8JcxfztsQIatA62NvyFCkacDQigpowlfDIcOeudo40="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "maliha-haroon",
+        "email": "binteharoon696@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "maliha-haroon",
+            "email": "binteharoon696@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-123m--hword-counter_1.1.0_1713869566918_0.6745453991916255"
+    },
+    "_hasShrinkwrap": false
+}

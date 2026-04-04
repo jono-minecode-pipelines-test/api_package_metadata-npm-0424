@@ -1,0 +1,54 @@
+{
+    "name": "01-plugin",
+    "version": "0.1.0",
+    "scripts": {
+        "serve": "vue-cli-service serve --open",
+        "build": "vue-cli-service build --open"
+    },
+    "dependencies": {
+        "core-js": "^2.6.5",
+        "vue": "^2.6.10"
+    },
+    "devDependencies": {
+        "@vue/cli-plugin-babel": "^3.6.0",
+        "@vue/cli-service": "^3.6.0",
+        "node-sass": "^4.9.0",
+        "sass-loader": "^7.1.0",
+        "vue-template-compiler": "^2.5.21"
+    },
+    "gitHead": "f7661dad58c6ed38d50cafc6747ab08bf9d93589",
+    "description": "## Project setup ``` npm install ```",
+    "_id": "01-plugin@0.1.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "10.15.3",
+    "_npmUser": {
+        "name": "zhubinnnnn",
+        "email": "416006620@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-+QCd27E0b129nwwzENahP5ECFgiyRsQLXXMV/ZkCKFQBGPngy3V2yz7yj2bTjXjv4KQ4x9ey3RqyufWLPgcphg==",
+        "shasum": "02602e2b0b1174bda6480413caa86317f225da42",
+        "tarball": "https://registry.npmjs.org/01-plugin/-/01-plugin-0.1.0.tgz",
+        "fileCount": 15,
+        "unpackedSize": 18641,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcws5mCRA9TVsSAnZWagAAl5QP/175ehoFC3CzOpeBtaOh\nv30u3rih7wbtx5m9wEIjutPTYTOXLPK1xCm/w/BONp7Tgq0jMKsVX9iqOYhU\nm52l9NhZU+MW3XQd4nnVLLldIdzsifjg7lShNaYI41eBDKWBKeUAJq77iveg\nWcl2z6/iVtz2iOGglRaUxh+YIBDPuaZMITGTrt04kHDLLWpIRhCtJeouqDSK\nhE4Ck1Qi/Nnn9BcDXigYJa4YNMKFGXkeFYBQ7uYY8SLzECrRP10My8Yzb+kH\ncPyeru+kdoMOuWGSD4IQDmUsh9W8LbyFaSS77WiuQyyx0WwRQn4I3FPM6zVp\nfxS1Lap/uxygU/mN06hTk8NSFtZene/xiZQk+pRGztiuh5Dl924j86BwjmO/\nNAxGJhxSHvwy7kT76tjfQc06hNZWKntqMReq3UvDrklHBFrqF3eJrRidu4dW\n6E/NQ8DiyzbhFxR+fhoXamfL+4cDMsm8peQbuZ45ekvC6hNV41M+scGEEM7E\nGSnP81Cd5pQjrzCiRPNh/C7WdXbRz+kmv2JcrCY/zI46V9oMeRs6AGpvXTbN\nrlx22fUD3FQp7gDj6CuWXyb7eMIRvP17t1lSh7nqU6q7Xk4BdrH+Df648A0J\nBegjnrQSJXTblYV3C0LN2KcTsKO9E0G8g2+gaK3i/jER72skMx8cuvsBUUtS\n+Y1y\r\n=8pGs\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDI8RL20TlNo5fqptunTrTkxVsmjG7whFuynXFNSlmXpAIhAMQ2efV6owRor5gtdj23hcixtk7KZ7Y5ap3VR0y4P6fz"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "zhubinnnnn",
+            "email": "416006620@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01-plugin_0.1.0_1556270694052_0.42062614135411325"
+    },
+    "_hasShrinkwrap": false
+}
