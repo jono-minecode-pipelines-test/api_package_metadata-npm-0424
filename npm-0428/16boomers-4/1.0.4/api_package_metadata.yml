@@ -1,0 +1,76 @@
+{
+    "name": "16boomers-4",
+    "version": "1.0.4",
+    "description": "node",
+    "main": "index.js",
+    "scripts": {
+        "test": "exit 0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Neverknowme16/KrizProject.git"
+    },
+    "keywords": [
+        "node"
+    ],
+    "author": {
+        "name": "node"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Neverknowme16/KrizProject/issues"
+    },
+    "homepage": "https://github.com/Neverknowme16/KrizProject#readme",
+    "dependencies": {
+        "krizproject": "^1.0.1",
+        "string-width": "^5.1.2",
+        "string-width-cjs": "npm:string-width@^4.2.0",
+        "strip-ansi": "^7.0.1",
+        "strip-ansi-cjs": "npm:strip-ansi@^6.0.1",
+        "wrap-ansi": "^8.1.0",
+        "wrap-ansi-cjs": "npm:wrap-ansi@^7.0.0",
+        "cybertea": "^1.1.4",
+        "riki02": "^1.1.4",
+        "@rikindrn/teagood": "^1.1.3",
+        "teagoodbless": "1.1.4",
+        "vanli": "^1.1.4",
+        "livan": "^1.1.0",
+        "uhuy-1": "^1.0.1",
+        "boomersproject": "^1.0.2"
+    },
+    "devDependencies": {
+        "next": "^1.0.0"
+    },
+    "_id": "16boomers-4@1.0.4",
+    "_nodeVersion": "20.13.1",
+    "_npmVersion": "10.5.2",
+    "dist": {
+        "integrity": "sha512-7B348+ZepNBJHncVxqQI0FaFv/Ne0njSMkLX8e1rgu3rkPiG+Cp0/HicFEbtxm7KgjmGnpHsSKU5n/UThJIbUQ==",
+        "shasum": "de1254b91ea416524b5f0f7e2e4f62f44e4ce2b7",
+        "tarball": "https://registry.npmjs.org/16boomers-4/-/16boomers-4-1.0.4.tgz",
+        "fileCount": 18,
+        "unpackedSize": 211083,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCXTTkQeNMgEYNuzIbZRAxjrchNweFFKgot6xyQq8Ny1AIgQtjZf8eJcEdq5X4sxCLEktoSNMNCYN9KkzxMJB/sL5E="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "16boomers",
+        "email": "fikribisnis16@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "16boomers",
+            "email": "fikribisnis16@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/16boomers-4_1.0.4_1717337775858_0.3012804506420699"
+    },
+    "_hasShrinkwrap": false
+}

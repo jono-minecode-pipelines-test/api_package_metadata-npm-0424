@@ -1,0 +1,41 @@
+{
+    "name": "123-test-import-abc",
+    "version": "1.0.0",
+    "author": "",
+    "license": "ISC",
+    "_id": "123-test-import-abc@1.0.0",
+    "maintainers": [
+        {
+            "name": "vepuha",
+            "email": "vepuha@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "cc0755e2e0b4525f740f9ea716cf21a0fb3d05dd",
+        "tarball": "https://registry.npmjs.org/123-test-import-abc/-/123-test-import-abc-1.0.0.tgz",
+        "fileCount": 2,
+        "integrity": "sha512-tpXtvTSCkA4xDExC5rlh+/AV/H15o1OehLi8F+50hJSLq1eKUCUOiS9Jt3OiUPeHCvX0YsPTuBdzdYq0Dh22tg==",
+        "signatures": [
+            {
+                "sig": "MEQCIBCVgW0cxJQBjgwKQFIwVstiWWpIQsV7yIrp7zyrMIUHAiAIJJjVGPk0Q3gCwp3MvnjxwppEWDWcmO1EtrVjEM6mTw==",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 232
+    },
+    "main": "index.js",
+    "gitHead": "3fb0e57e1e4823843b43febed1dcd6ebc322c50e",
+    "_npmUser": {
+        "name": "vepuha",
+        "email": "vepuha@gmail.com"
+    },
+    "_npmVersion": "8.19.4",
+    "description": "desc",
+    "directories": {},
+    "_nodeVersion": "16.20.2",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/123-test-import-abc_1.0.0_1721078111577_0.0032218799646177576",
+        "host": "s3://npm-registry-packages"
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "name": "1216l",
+    "version": "0.0.1",
+    "description": "\"\u8fd9\u662f\u4e00\u9996\u7b80\u5355\u7684\u5c0f\u6b4c\u66f2\"",
+    "main": "over.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "\"lows\""
+    ],
+    "author": {
+        "name": "\"abcd\""
+    },
+    "license": "ISC",
+    "_id": "1216l@0.0.1",
+    "_npmVersion": "6.2.0",
+    "_nodeVersion": "10.9.0",
+    "_npmUser": {
+        "name": "lxuancai",
+        "email": "995721905@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-e8yo1eX8O68ll01arj/MvbRoaUIkLDtPs7SLo6pMTGE3IWiu05cnAkkTXOwtiNkMdAmHNdE/lMZltJVJO/9miw==",
+        "shasum": "32c0b7b6c1be7b293ce9338e900b909965a21076",
+        "tarball": "https://registry.npmjs.org/1216l/-/1216l-0.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 733,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbhld/CRA9TVsSAnZWagAA4igQAI4dqA1a0vpiEhZjIfSJ\nTUKIHcEOriPqDkHgVZMdNwLCwWbT9n8bKhIGqgZ+WTDJ4lQ+p1PWWhc/fug3\nEeWvRv5m2OwauVRqzvIqKwdbh9pdf+EL3iC9Bcr7qX+ejXjaKR2bdVwfIArF\np8BOfa6gq2sQ8A2v2ZTLKFQiPyVeL6WZCtB+PL88PBfbQdyhZnWpvH7LLSyA\nPq5HjaE4SaJmlKK+d/zeIbWFOgR1wcGhPW45U1xXvh6vzzWajYyVjJwOwcNl\n+XMg4w17oBTuwR1XHTmfvhHb/z+7WETzeHAUJbFQwtMY8MrwjiN6kj/rB3yI\nWcFrICQbYwxeUbmOQpTH9UteGHoZ8Wl3A5GniV+UmyFjHPNqk4SWDi2zh0mL\nZQFuVJwXjKW7pHjL2GeeqjPkOJotO7q+X+mtrpq3KNu3mm/vUPi+1oxgK5JV\nxwx3MgQRXXQH7onbUxvctymhkDWx9nch6O/bcwVFwYMLkzB95opB7rDxtTJW\ntRJJWHRXgEMV+2HhpoIVlASIDeq9P6hFah2mtNi/61NPiPEhq+hGvJKhATjp\nEVY5WXmx/6t1TY/ZpOlLOMjvM87hqhPjNZhVqQ784huoFHeDDgb62G0AANRy\nG+rx1ei9TpmTJYHjuRGZZb7c8vPITVH/GrtbaVLUlyDucrYeXw2b37XKdpRF\nTdGV\r\n=3aOw\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDye13ysy4wCDq9T62qan9qo+PQVwheOo9j0Wyk7a7U6QIhAObA8EL4a2cfDgY87l6GmH/sHXKK/EOpQTgXtJpjYIuM"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "lxuancai",
+            "email": "995721905@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1216l_0.0.1_1535530878711_0.17279144094049226"
+    },
+    "_hasShrinkwrap": false
+}

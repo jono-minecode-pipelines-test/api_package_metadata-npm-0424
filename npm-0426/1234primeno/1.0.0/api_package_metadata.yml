@@ -1,0 +1,53 @@
+{
+    "name": "1234primeno",
+    "version": "1.0.0",
+    "description": "new_package",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "calculator"
+    ],
+    "author": {
+        "name": "alladatejeshnaidu",
+        "email": "alladatejeshnaidu003@gmail.com"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "teja3": "^1.0.0"
+    },
+    "devDependencies": {},
+    "_id": "1234primeno@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-xIAWYp/Uv9YPtm2ogojJbs+QUFOWWf+nsMo6uZqP4lZflMh+hKMnnWR2ZZS4KPNAk9pOhlEuHHH0/MleMF5/5w==",
+        "shasum": "897d63d9c04317a50f723d5cd66f9d6aba47fafa",
+        "tarball": "https://registry.npmjs.org/1234primeno/-/1234primeno-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 900,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCFBsNZnAp5VKE0jloL3fsw/KRrT4sE+vNPK0g/xm+J8wIgBwOcbDmWXMCMYWuw/ZxUqVCWf4zYSO8s1DTOUWq3tEQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "alladatejeshnaidu",
+        "email": "alladatejeshnaidu003@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "alladatejeshnaidu",
+            "email": "alladatejeshnaidu003@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1234primeno_1.0.0_1706172679597_0.5163670165472494"
+    },
+    "_hasShrinkwrap": false
+}

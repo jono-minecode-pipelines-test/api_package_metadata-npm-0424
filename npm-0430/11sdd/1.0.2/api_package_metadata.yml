@@ -1,0 +1,48 @@
+{
+    "name": "11sdd",
+    "version": "1.0.2",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^0.21.1"
+    },
+    "_id": "11sdd@1.0.2",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "6.14.10",
+    "dist": {
+        "integrity": "sha512-kSTJh/hRfqJcFl2zOgk9pYWmhdP+5Q5jvL6Mg7TqSUPPboSDnRmalbSi+RXGWP1LZQcMa7ivm3oFpl+DglxupA==",
+        "shasum": "ba01bd29d5f85e6581bbbb279422796675a6d3ca",
+        "tarball": "https://registry.npmjs.org/11sdd/-/11sdd-1.0.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 276,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf9XfMCRA9TVsSAnZWagAA594P/3ycwzxAzi2KIhTImSsG\nnNNLF+/SgnRjCFfz5aZWClY1vJpJn8MXYHgbsWk3eCpnwvjqKLFZhkczQPRK\n9QTDQYDOEYeQU5sIx7EdfR69oqkInUPd2ZuJZgxLISIlA1anD1PE9e4QEwlm\nGdJxVJ7MIA9itG3MXiaMLVfODYaJH1e2Jf5t8jY88WOt39LWZ9ONNghFYOkb\nh/yJlvJq+L2PWVCIXj4mdZ3ssMoe27JB/scXcdjkZILatDPbapv1w1VTV54H\nG86j5tOsdslcwy2kIp3cM3Kwv2Gz7UbJOD3l7SMYyeXFk0Ktsqq3avRBL+FL\nUK3tnAN0EwHTAlMU8razicTo2lZ7cvH5AKs0L8usMT73xKxkniQbFwfwGH+1\n/TPHR+ZvNW+wdeoVrZNHMsn5vd8CTRXH6s7v0spc6GFF9bpfQhdXOWlb8fP4\n6iQpDtn/kYEMO+523rTvuaLPDpVfjB/9h4q70iD3SYd2IHSep7viKzJLUgnt\nbx3AC28gjb7h1K3h+tdyNvJssEPybiTzv5ec/b7I7S7c1WAM/P6sCgSKZL14\nZ/UCP93DLpmJSWo20BqkjvtgV9gAwUi5cMAbwGr8ns8UusvaCDaHtVq178hx\niq+O8d2mEcixJExdNwR+iOhqMNbg7DQDEBXnrIPaKDTvD1hg+Oojc/yfH1pv\nrbsx\r\n=yDTK\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDxXmG2XIgKhEvBZUcNLPeX6Gsr/whQSTm/OqhpxbAi4QIhAK17vKFdnRr/LxJBsL6iQY2DIiBpCo5JYqUsPhiqMalF"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shidingding",
+        "email": "1621303234@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shidingding",
+            "email": "1621303234@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11sdd_1.0.2_1609922507718_0.7846973473178449"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,44 @@
+{
+    "name": "1810b_yhg",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1810b_yhg@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-JRgkR3/PQVfRWkzhwSzoksn2DOKaluE0CaAa7WVdjRUjyV3UAVNL6LeHTHtF/CC8/d1lkseUtmHU4eGeQpGSCQ==",
+        "shasum": "f269b196c2521d90ec6494d933a4dd9e62641104",
+        "tarball": "https://registry.npmjs.org/1810b_yhg/-/1810b_yhg-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 2290,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf306zCRA9TVsSAnZWagAA7yoP/2RyPszepz42kY7qvPM7\noK09J+N1cbJKf+B3rRbMaYrAwCjdXuvOF4+tKlXFMTAZNcnTB/XurhvK+pMC\nURzQFa+kf8wrEpj0igM4IEdcwvlCJOX+l4mQ1LdRWRyhCY9YFfuL8muep5fa\nua5QWFUj9D4vgagOU+QJE5aYiaymTSjjDL9hUoRwkuHdDHFK5T72eEk005TB\nzrY/qrIOWZs/6+Zi0h/eKpgUu3LyJhUfg290ZU1avcUEJ5UQQEIQ667ot7xX\nDN52oAqO/y3nNreDapC/j6tsGVcSrOJ4CZGj9OT0sG+SFLepN1F90EJGmi7k\npjdi7mpUmAmcPh9YcfYLtGhrIT0iJ8eZas8b8ZczNot1Nb2+Nw/QaiGm74wA\nZxcyMIaFyUvQMA8REpnZpBA9gh1OcnGUiXtTXtUUWWxSXE7tPSJRmM7wJmIh\nslrs92hOl14KO3ddOTPqBa/d2l1hsJDEhKUaSCKRfKAZffczbhfwOEBoWfHa\n0zXL1FUhmitbdNTRbkXsMzaKKH+FodequhaJ/gSw6ZlGU+vqbxbu6TzHla5l\nlI/opQCDKl0X6Jz5j6TOjT9iFwCBssF139062MRNDHC7Qrk5qz/ip/Yzz8h9\nF8PhOm/D6XRqEeQJ5CLYfqX1EeUTzQjX1IuNpg3Y9+fo5BqabscAsM1otbHa\nmrSQ\r\n=pg20\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDvmo28O+u1kOlYfClNffz9cU9DthHw4RwJPl/X4aCwhgIgCyHX3VCFTekLNAM5PqUaIc7FR+sPfUm5E1zKkpk49I0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "xiguassr",
+        "email": "623844246@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xiguassr",
+            "email": "623844246@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1810b_yhg_1.0.0_1608470195429_0.5410177008036949"
+    },
+    "_hasShrinkwrap": false
+}

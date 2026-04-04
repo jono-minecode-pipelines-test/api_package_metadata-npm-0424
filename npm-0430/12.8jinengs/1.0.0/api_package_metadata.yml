@@ -1,0 +1,44 @@
+{
+    "name": "12.8jinengs",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "12.8jinengs@1.0.0",
+    "_nodeVersion": "14.10.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-p/U8LJNwGdTmpv7mf5CiQYtwIll1kfxsoJTBzUC248OERV5f1zeXYLRX+ZsXp6v/i0/UaSCIILDI31YTdU8B9g==",
+        "shasum": "8fb6d1efb7c4e070ac36d200d9e73e7f85815bd6",
+        "tarball": "https://registry.npmjs.org/12.8jinengs/-/12.8jinengs-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 207,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfzsyoCRA9TVsSAnZWagAAyXMP/2fgs7Hmdl84O2RJFT86\n/U7FsuwMIeCITlb54OvPzyaTh9bAobred73/18A7L1BffDiVkTNvKrFvMSac\nBfAK4Jahl4rWPzFHW7TZ4eiCQSPohnoeFK8JJOCDApP44bRgw/n8ODs5b4ej\nuKnAD9gvkRWdbhJ0q1/KbzczXL79VRbT1DBSzvP8MgJXnOdtmdYNqT5+vTjC\nrMp0e5X0rgndrtoXRE/3SAIcOamrKqPQqrLYAbVpHUR9E+jy8kO7/zHVHA8H\nTmIBlZVnklaGvg/luwNcihNCZ7izsSdp8RlxjYi8QefcfdHchpldSt8smmB5\nVpBvORNr8xmbRBSQ2I/rfu3fJoJhM51iY30pOI9gbucy8m4cza50FAMU34Fh\nTE954clhT8pHbD69Fm8dEkP1MMoDpLiA72Ms+j6Nc4GPv5+lWTc9mxLOGEZr\n33FPgPt0v62dGZQ4XpJ1Q5qJZ9B2n3qZMCgZhNNzLm2so0JOEirs5I1HkCpX\nLrVmwsrAEDGYtUmKCYm8wBsLpWYoRMcCAOEikLXdrQj/V7mwT71va9Aiu4Lu\nbW5z6jq25obTl8xYwdK1vjGfZzEe0OrKprnimxEvOgmrMA6Cr1xMCqvtVydJ\n2V42c3N2Px3h/5tcgtN6gHQ+tjXWMmTp1Zm+n+hzg0cg7wGneRzJMCFtkrRR\nqkdw\r\n=ZII8\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD6p3nu3v7SW8WJBkDn1AmXHixW4eO/x6wZ5loxjLHx1AIhAKTWeJYRKcRjdYycbO2683jBpJJStRFgGSbPA77cBBNF"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "lmxs",
+        "email": "1977321361@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lmxs",
+            "email": "1977321361@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12.8jinengs_1.0.0_1607388328137_0.2057621979966502"
+    },
+    "_hasShrinkwrap": false
+}
