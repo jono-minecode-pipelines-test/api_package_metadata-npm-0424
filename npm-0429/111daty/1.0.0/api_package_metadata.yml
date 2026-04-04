@@ -1,0 +1,48 @@
+{
+    "name": "111daty",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "star": "index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "111daty@1.0.0",
+    "_nodeVersion": "14.17.1",
+    "_npmVersion": "7.21.0",
+    "dist": {
+        "integrity": "sha512-DmeNZr00I/XuiOXp9ecleY63Qxq4Qy8AbtP0ykfqaB6Z1CH1uoV7vUOAkLtgkjecvjq0rmu03qOKQEdMO4Bqaw==",
+        "shasum": "56887084ffb53dd00820f7d55b33696e940555e0",
+        "tarball": "https://registry.npmjs.org/111daty/-/111daty-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 307,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhPei3CRA9TVsSAnZWagAAwYsP/jR95iYqbBo0yUU8Ikh1\nmlWfWvNSGk0nq60JMXB1Rr0zseLOOu2P3KpTX9sYn68QpxGAVtxL4nWy2UOL\nTERsPtlRZBYdnUzma3HcFChuzXy0nLslzeDgZ9NAq0zRSGfYCyDfHQowN1qb\nfipJj9Km0ze1B6qOWYBFXSyXNd+loHXdbd/OVjxEw3rmpJ738z3UyV4juQcx\n7jQlVl/jRVx8GMuTWd9gXV0tPkKdhDBzSS+tNcPXsSQW5q1OuLx7okx0HCC/\nY2e2i+fZ+wtebU7QY60mrtGpb0tn7Mdc2ApJACqjDXrKRquF3STun4tIoy6I\ntGdb4CVlPO40P5/jLA1/BgHy5bPmgOsq6FmKpLu65NBGFLAfu4iSTpaugz4c\n0WplLXjRZ5SE8nv1MCkpnD25zLAst9boyCpiJYxbNxOmg+DB6HQaAate4Y/y\ns4xL/hrghZamhf4T+Evl3mB/dRVC+wlZpBvStOu5uaz+H/w7q1plYjeE49+a\nSuIUVDLAX1yaRkeLj9I7l0XH4BHSsg35QLHbTqZPStSxhIa/pEDSxbwOrhz/\nQQ2huV0ux+EPj5Mqov9nqFZM8IMcE5STZnHap8XsxxhnjftmpxGsrHaQ28Y3\nNfwjlR8azaN1cc7Ea1RdpyIn0Tz+zVFv24RWcJQCItz3Wp6izq5YyXggz+qb\nMmSw\r\n=L8zL\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGOEMFz9T0Ivbv95vEuBipOa/7Z+LvBa9o3lFN51tkThAiEAngp7j9B6g7goleUDb7NA5CRTB9TlQt3mDkioegX5FyQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "senter",
+        "email": "1492174091@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "senter",
+            "email": "1492174091@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/111daty_1.0.0_1631447222913_0.9999118279856227"
+    },
+    "_hasShrinkwrap": false
+}
